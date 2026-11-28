@@ -1,0 +1,57 @@
+{
+  "brand": "HOLDMANN DIGITAL",
+  "currency": "EUR",
+  "budget": 0,
+  "publicCatalog": "https://mensch-maschine-holdmann.sublimepersimmon.chatgpt.site/holdmann-digital/",
+  "products": [
+    {
+      "id": "542976",
+      "name": "KI Music Business",
+      "category": "Musik",
+      "url": "https://onlinekurse-von-experten.com/ki-music-business-frontend/#aff=Andreholdmann",
+      "status": "historically_checkout_verified",
+      "commission": null
+    },
+    {
+      "id": "607228",
+      "name": "KI Speed Business",
+      "category": "KI",
+      "url": "https://www.digistore24.com/redir/607228/Andreholdmann/",
+      "status": "historically_redirect_verified",
+      "commission": null
+    },
+    {
+      "id": "659619",
+      "name": "Pain Zero",
+      "category": "Gesundheit",
+      "url": "https://www.digistore24.com/redir/659619/Andreholdmann/",
+      "status": "historically_redirect_verified",
+      "commission": null
+    },
+    {
+      "id": "363387",
+      "name": "KI Affiliate School Masterclass",
+      "category": "Business",
+      "url": "https://www.digistore24.com/redir/363387/Andreholdmann/",
+      "status": "historically_destination_verified",
+      "commission": null
+    },
+    {
+      "id": "ads-mastery",
+      "name": "Ads Mastery",
+      "category": "Business",
+      "url": "https://adsmastery.de/fb-ig-ads/#aff=Andreholdmann",
+      "status": "pending",
+      "commission": null
+    },
+    {
+      "id": "business-kickstart",
+      "name": "Business Kickstart",
+      "category": "KI",
+      "url": "https://business-kickstart.de/ki-training-1/#aff=Andreholdmann",
+      "status": "pending_checkout",
+      "commission": null
+    }
+  ],
+  "policy": "No new publication without verified partnership; no paid campaigns; no invented metrics; deduplicate by product ID."
+}
