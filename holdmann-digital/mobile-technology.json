@@ -1,0 +1,462 @@
+{
+  "brand": "HOLDMANN DIGITAL",
+  "department": "Mobile Technology",
+  "currency": "EUR",
+  "budget": 0,
+  "publication": "internal candidates only; not live offers",
+  "partners": [
+    {
+      "name": "Amazon PartnerNet",
+      "signup": "https://partnernet.amazon.de/signup",
+      "status": "account unverified"
+    },
+    {
+      "name": "EcoFlow",
+      "signup": "https://de.ecoflow.com/pages/affiliate-program",
+      "status": "application pending"
+    },
+    {
+      "name": "Jackery",
+      "signup": "https://de.jackery.com/pages/affiliate-program",
+      "status": "application pending"
+    },
+    {
+      "name": "Awin",
+      "signup": "https://www.awin.com/de/getting-started",
+      "status": "check fees before application"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "MT-1-1",
+      "category": "Navigation",
+      "name": "Marineradar",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-1-2",
+      "category": "Navigation",
+      "name": "AIS-Empfänger",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-1-3",
+      "category": "Navigation",
+      "name": "AIS-Transponder",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-1-4",
+      "category": "Navigation",
+      "name": "GPS-Handgerät",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-1-5",
+      "category": "Navigation",
+      "name": "Kartenplotter",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-1-6",
+      "category": "Navigation",
+      "name": "Echolot",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-2-1",
+      "category": "Autopiloten",
+      "name": "Pinnenpilot",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-2-2",
+      "category": "Autopiloten",
+      "name": "Radpilot",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-2-3",
+      "category": "Autopiloten",
+      "name": "Autopilot-Steuergerät",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-2-4",
+      "category": "Autopiloten",
+      "name": "Windsensor",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-2-5",
+      "category": "Autopiloten",
+      "name": "NMEA-2000-Zubehör",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-3-1",
+      "category": "KI und Robotik",
+      "name": "Raspberry Pi",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-3-2",
+      "category": "KI und Robotik",
+      "name": "NVIDIA Jetson",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-3-3",
+      "category": "KI und Robotik",
+      "name": "Mini-PC",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-3-4",
+      "category": "KI und Robotik",
+      "name": "KI-Kamera",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-3-5",
+      "category": "KI und Robotik",
+      "name": "Sensormodul",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-4-1",
+      "category": "Solar",
+      "name": "Flexibles Solarmodul",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-4-2",
+      "category": "Solar",
+      "name": "Faltbares Solarmodul",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-4-3",
+      "category": "Solar",
+      "name": "MPPT-Regler",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-4-4",
+      "category": "Solar",
+      "name": "Solarkabel",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-4-5",
+      "category": "Solar",
+      "name": "Solar-Montagesystem",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-5-1",
+      "category": "Mobiler Strom",
+      "name": "Powerstation",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-5-2",
+      "category": "Mobiler Strom",
+      "name": "LiFePO4-Batterie",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-5-3",
+      "category": "Mobiler Strom",
+      "name": "Powerbank",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-5-4",
+      "category": "Mobiler Strom",
+      "name": "Wechselrichter",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-5-5",
+      "category": "Mobiler Strom",
+      "name": "DC-DC-Ladegerät",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-5-6",
+      "category": "Mobiler Strom",
+      "name": "Batteriemonitor",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-6-1",
+      "category": "Lampen",
+      "name": "LED-Campinglampe",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-6-2",
+      "category": "Lampen",
+      "name": "Stirnlampe",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-6-3",
+      "category": "Lampen",
+      "name": "Solarleuchte",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-6-4",
+      "category": "Lampen",
+      "name": "Navigationsleuchte",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-6-5",
+      "category": "Lampen",
+      "name": "Taschenlampe",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-7-1",
+      "category": "Kommunikation",
+      "name": "Mobiler Router",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-7-2",
+      "category": "Kommunikation",
+      "name": "Satelliteninternet-Terminal",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-7-3",
+      "category": "Kommunikation",
+      "name": "UKW-Seefunkgerät",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-7-4",
+      "category": "Kommunikation",
+      "name": "Mobilfunkantenne",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-7-5",
+      "category": "Kommunikation",
+      "name": "GPS-Kommunikator",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-8-1",
+      "category": "Gadgets",
+      "name": "Outdoor-Smartphone",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-8-2",
+      "category": "Gadgets",
+      "name": "Actionkamera",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-8-3",
+      "category": "Gadgets",
+      "name": "Outdoor-Smartwatch",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-8-4",
+      "category": "Gadgets",
+      "name": "Mobiler Monitor",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-8-5",
+      "category": "Gadgets",
+      "name": "Wasserdichte Gerätetasche",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-9-1",
+      "category": "Sicherheit",
+      "name": "Rettungsweste",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-9-2",
+      "category": "Sicherheit",
+      "name": "PLB-Notfallsender",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-9-3",
+      "category": "Sicherheit",
+      "name": "EPIRB",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-9-4",
+      "category": "Sicherheit",
+      "name": "Wasserfilter",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    },
+    {
+      "id": "MT-9-5",
+      "category": "Sicherheit",
+      "name": "Rauchmelder",
+      "status": "research",
+      "affiliateUrl": null,
+      "price": null,
+      "commission": null
+    }
+  ],
+  "rules": [
+    "No invented affiliate links",
+    "No spending",
+    "Deduplicate by seller and ASIN or manufacturer model",
+    "Use approved product assets only",
+    "No safety guarantees for navigation or emergency equipment",
+    "Publish only verified partnerships"
+  ]
+}
